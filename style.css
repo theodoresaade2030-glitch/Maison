@@ -1,0 +1,201 @@
+/* Maison Website Styles */
+
+body {
+    background-color: #FAF8F5;
+    color: #2E3330;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* Navigation Bar */
+nav {
+    background-color: #162B24;
+    padding: 15px;
+    text-align: center;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+#brand-logo {
+    display: block;
+    width: 150px;
+    margin: 0 auto 10px auto;
+    background-color: #FAF8F5;
+    padding: 5px;
+}
+
+.nav-item {
+    display: inline;
+    margin-left: 12px;
+    margin-right: 12px;
+}
+
+.nav-link {
+    color: #FAF8F5;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Page Title Header */
+header {
+    background-color: #FFFFFF;
+    color: #162B24;
+    width: 750px;
+    margin: 30px auto 0 auto;
+    padding: 40px 50px 20px 50px;
+    text-align: center;
+    border-bottom: 2px solid #B89758;
+}
+
+header h1 {
+    color: #162B24;
+    font-family: Georgia, serif;
+    font-size: 34px;
+    margin-bottom: 8px;
+}
+
+header h2 {
+    color: #B89758;
+    font-family: Georgia, serif;
+    font-size: 18px;
+    font-style: italic;
+    border-bottom: none;
+    margin-top: 0;
+}
+
+header p {
+    color: #2E3330;
+}
+
+/* Page Sections */
+section {
+    background-color: #FFFFFF;
+    width: 750px;
+    margin: 0 auto;
+    padding: 25px 50px;
+    border-bottom: 1px solid #E2C792;
+}
+
+.section-header {
+    text-align: left;
+}
+
+h1, h2, h3 {
+    color: #162B24;
+    font-family: Georgia, serif;
+}
+
+h2 {
+    font-size: 22px;
+    border-bottom: 1px solid #B89758;
+    padding-bottom: 5px;
+}
+
+h3 {
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+
+/* Buttons */
+.button {
+    display: inline-block;
+    background-color: #162B24;
+    color: #FAF8F5;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 8px 16px;
+    margin-top: 5px;
+}
+
+/* Items List */
+.card {
+    padding: 15px 0;
+    border-bottom: 1px solid #FAF8F5;
+}
+
+.card img {
+    width: 220px;
+    height: auto;
+    border: 1px solid #B89758;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.watch-img {
+    background-color: #FFFFFF;
+    padding: 5px;
+}
+
+.price-tag {
+    display: inline-block;
+    background-color: #FAF8F5;
+    color: #162B24;
+    border: 1px solid #B89758;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 2px 8px;
+    margin-bottom: 8px;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    border: 1px solid #B89758;
+    padding: 10px;
+    text-align: left;
+}
+
+th {
+    background-color: #FAF8F5;
+    color: #162B24;
+}
+
+/* Contact Form */
+form {
+    margin-top: 15px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    color: #162B24;
+    margin-bottom: 4px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 14px;
+    border: 1px solid #B89758;
+    font-family: Arial, sans-serif;
+}
+
+/* Footer */
+footer {
+    background-color: #162B24;
+    color: #FAF8F5;
+    padding: 25px;
+    margin-top: 40px;
+    text-align: center;
+}
+
+footer h3 {
+    color: #B89758;
+}
+
+footer p {
+    color: #FAF8F5;
+    font-size: 14px;
+}
